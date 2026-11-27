@@ -1,0 +1,61 @@
+{
+  "name": "祈愿概率计算器",
+  "short_name": "祈愿计算器",
+  "description": "原神抽卡概率计算器：角色池软保底、武器池神铸定轨、命座 × 精炼组合策略，输入抽数即得完整概率分布。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06070e",
+  "theme_color": "#06070e",
+  "categories": [
+    "utilities",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "C×R 组合策略",
+      "short_name": "组合策略",
+      "url": "./#m=combo&n=300&st=c1.w1.c7.w5",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "角色池",
+      "short_name": "角色池",
+      "url": "./#n=90",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
